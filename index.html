@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="أدوات مالية عربية مجانية لحساب المخاطرة وحجم الصفقة والنسب والعائد المركب.">
+  <title>BLACK BLUE SMART TOOLS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">BB</span><div><strong>BLACK BLUE</strong><small>SMART TOOLS</small></div></div>
+    <span class="free">أدوات مجانية</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">أدوات مالية عملية</p>
+      <h1>احسب قراراتك بوضوح.</h1>
+      <p class="lead">أدوات عربية مجانية تساعدك على فهم المخاطرة، وحجم الصفقة، والنسب، والعائد المركب.</p>
+    </section>
+
+    <nav class="tabs" aria-label="الأدوات">
+      <button class="tab active" data-tool="risk">إدارة المخاطر</button>
+      <button class="tab" data-tool="position">حجم الصفقة</button>
+      <button class="tab" data-tool="percent">النسبة المئوية</button>
+      <button class="tab" data-tool="compound">العائد المركب</button>
+    </nav>
+
+    <section class="tool active" id="risk">
+      <div class="tool-head"><div><h2>حاسبة المخاطرة</h2><p>احسب قيمة المبلغ الذي تخاطر به في الصفقة.</p></div><span class="tag">01</span></div>
+      <div class="fields">
+        <label>رصيد الحساب ($)<input id="riskBalance" type="number" min="0" step="any" value="1000"></label>
+        <label>نسبة المخاطرة (%)<input id="riskPercent" type="number" min="0" max="100" step="any" value="1"></label>
+      </div>
+      <button class="calculate" id="riskBtn">احسب المخاطرة</button>
+      <div class="result"><small>المبلغ المعرض للخطر</small><strong id="riskResult">$10.00</strong></div>
+      <p class="hint">الحاسبة تعليمية. لا تحدد وحدها ما إذا كانت الصفقة مناسبة.</p>
+    </section>
+
+    <section class="tool" id="position">
+      <div class="tool-head"><div><h2>حاسبة حجم الصفقة</h2><p>تقدير حجم المركز بناءً على قيمة المخاطرة والمسافة إلى وقف الخسارة.</p></div><span class="tag">02</span></div>
+      <div class="fields">
+        <label>المبلغ الذي تقبل خسارته ($)<input id="posRisk" type="number" min="0" step="any" value="10"></label>
+        <label>الخسارة لكل وحدة/عقد ($)<input id="posLoss" type="number" min="0" step="any" value="2"></label>
+      </div>
+      <button class="calculate" id="positionBtn">احسب الحجم</button>
+      <div class="result"><small>حجم المركز النظري</small><strong id="positionResult">5 وحدات</strong></div>
+      <p class="hint">أدخل قيمة الخسارة النقدية لوحدة واحدة عند وقف الخسارة. قيمة العقد تختلف حسب الوسيط والرمز.</p>
+    </section>
+
+    <section class="tool" id="percent">
+      <div class="tool-head"><div><h2>حاسبة النسبة المئوية</h2><p>احسب نسبة رقم من رقم آخر.</p></div><span class="tag">03</span></div>
+      <div class="fields">
+        <label>القيمة<input id="part" type="number" step="any" value="25"></label>
+        <label>الإجمالي<input id="whole" type="number" step="any" value="200"></label>
+      </div>
+      <button class="calculate" id="percentBtn">احسب النسبة</button>
+      <div class="result"><small>النسبة</small><strong id="percentResult">12.50%</strong></div>
+    </section>
+
+    <section class="tool" id="compound">
+      <div class="tool-head"><div><h2>حاسبة العائد المركب</h2><p>تقدير نمو مبلغ مع عائد دوري ثابت افتراضياً.</p></div><span class="tag">04</span></div>
+      <div class="fields">
+        <label>المبلغ الابتدائي ($)<input id="initial" type="number" min="0" step="any" value="100"></label>
+        <label>العائد لكل فترة (%)<input id="rate" type="number" step="any" value="5"></label>
+        <label>عدد الفترات<input id="periods" type="number" min="0" step="1" value="12"></label>
+      </div>
+      <button class="calculate" id="compoundBtn">احسب النمو</button>
+      <div class="result"><small>القيمة الافتراضية النهائية</small><strong id="compoundResult">$179.59</strong></div>
+      <p class="hint">هذا سيناريو رياضي افتراضي، وليس توقعاً للعائد أو وعداً بالربح.</p>
+    </section>
+
+    <section class="disclaimer">
+      <strong>تنبيه مهم</strong>
+      <p>هذه الأدوات للحساب والتثقيف فقط، ولا تقدم توصيات استثمارية أو تداولية. النتائج تعتمد على الأرقام التي تدخلها، وقد لا تشمل الرسوم أو الانزلاق أو شروط الوسيط.</p>
+    </section>
+  </main>
+
+  <footer><span>BLACK BLUE SMART TOOLS</span><span>نسخة أولية مجانية • 2026</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
